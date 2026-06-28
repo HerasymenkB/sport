@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СИСТЕМНЫЙ ПРОТОКОЛ | Анаболизм и Рельеф</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar (iOS Segmented Control) -->
+  <nav class="nav-bar">
+    <a href="#philosophy" class="nav-item active">Философия</a>
+    <a href="#routine" class="nav-item">Режим</a>
+    <a href="#nutrition" class="nav-item">Питание</a>
+    <a href="#recipes" class="nav-item">Рецепты</a>
+    <a href="#workout" class="nav-item">Тренировки</a>
+    <a href="#posture" class="nav-item">Осанка</a>
+    <a href="#vitamins" class="nav-item">Витамины</a>
+  </nav>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-badge">Авторская Методика</div>
+    <h1>🦾 СИСТЕМНЫЙ ПРОТОКОЛ</h1>
+    <p>Анаболизм, рельеф и здоровье суставов без взвешивания еды и ментального выгорания.</p>
+    <div class="header-actions">
+      <button class="btn-primary" id="print-pdf-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+        Сохранить как PDF / Печать
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Interactive Daily Tracker Widget -->
+    <div class="tracker-widget">
+      <div class="tracker-title">
+        <span>⚡ Твой Прогресс Дня</span>
+        <span id="progress-percent" style="color: var(--accent-green);">0%</span>
+      </div>
+      <div class="tracker-checklist">
+        <div class="check-item" data-id="water">
+          <div class="checkbox"></div>
+          <span>💧 Вода > 3 литров</span>
+        </div>
+        <div class="check-item" data-id="warmup">
+          <div class="checkbox"></div>
+          <span>🧘‍♂️ Зарядка & Вакуум</span>
+        </div>
+        <div class="check-item" data-id="pelvis">
+          <div class="checkbox"></div>
+          <span>🦴 Работа над тазом</span>
+        </div>
+        <div class="check-item" data-id="workout">
+          <div class="checkbox"></div>
+          <span>🏋️‍♂️ 5-Дневный сплит</span>
+        </div>
+        <div class="check-item" data-id="steps">
+          <div class="checkbox"></div>
+          <span>🚶‍♂️ 15k - 30k шагов</span>
+        </div>
+        <div class="check-item" data-id="sleep">
+          <div class="checkbox"></div>
+          <span>🌙 Сон 8 часов</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Philosophy -->
+    <section id="philosophy" class="section">
+      <h2 class="section-title">🧬 1. Философия и Натуральный Тренинг</h2>
+      <div class="card">
+        <p>Привет! Если ты здесь, значит, тебе надоело слушать бесконечный бред «фитнес-гуру» и перегружать голову тоннами противоречивой информации. Я создал эту систему с одной целью: дать тебе рабочую, железобетонную схему, которая строит эстетичное, сухое и мощное тело на всю жизнь.</p>
+        
+        <div class="callout callout-warning" style="margin-top: 20px;">
+          <strong>ВАЖНЫЙ ДИСКЛЕЙМЕР:</strong> Здесь не будет «волшебных таблеток» или обещаний накачать 10 кг мышц за неделю. Некоторые вещи покажутся простыми, но именно в этой дисциплине кроется максимальная эффективность.
+        </div>
+
+        <h3 style="margin-top: 20px; font-size: 1.2rem;">Тренинг длиной в жизнь и эффект «Андроида»</h3>
+        <p style="color: var(--text-secondary); margin-top: 8px;">Главный секрет — не «подсушиться к лету» за 3 месяца, а понять технику, внедрить её в свой лайфстайл и придерживаться её всю жизнь. Через пару лет регулярной работы по этой системе люди вокруг начнут шептаться, что ты «химик» или сидишь «на Андроидах» (стероидах). Не переживай по этому поводу — улыбайся и продолжай делать свое дело!</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Routine -->
+    <section id="routine" class="section">
+      <h2 class="section-title">⚡ 2. Ежедневный Режим и Системный План</h2>
+      <div class="card">
+        <div class="callout callout-info">
+          <strong>Золотая формула дня:</strong> Утренний старт ➡️ Гидратация & БАДы ➡️ Зарядка & Вакуум ➡️ Питание & Силовая ➡️ LISS Кардио (15-30k шагов)
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 20px;">
+          <div style="background: rgba(255,255,255,0.03); padding: 16px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-cyan); margin-bottom: 8px;">💧 1. Гидратация</h4>
+            <p style="font-size: 14px; color: var(--text-secondary);">Железный стандарт: от <b>3 литров чистой воды</b> в день. Сливает отеки, разгоняет метаболизм и защищает суставы.</p>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.03); padding: 16px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-green); margin-bottom: 8px;">🚶‍♂️ 2. LISS-Кардио</h4>
+            <p style="font-size: 14px; color: var(--text-secondary);">От <b>15 000 до 30 000 шагов</b> в день. Быстрый уверенный темп. Не жжет мышцы и жжет чистый жир без кортизола.</p>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.03); padding: 16px; border-radius: var(--radius-md);">
+            <h4 style="color: var(--accent-orange); margin-bottom: 8px;">🚨 3. Анаболическое окно</h4>
+            <p style="font-size: 14px; color: var(--text-secondary);">После спонтанного спорта (скейт/сноуборд) — порция протеина (изолята) + банан для блокировки катаболизма.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Nutrition -->
+    <section id="nutrition" class="section">
+      <h2 class="section-title">🥗 3. Стратегия Питания и БЖУ</h2>
+      <div class="card">
+        <p style="margin-bottom: 20px;">Подсчет калорий — путь к ментальному выгоранию. Мы строим рекомпозицию за счет четкого тайминга нутриентов.</p>
+
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="padding: 12px 16px; background: rgba(255,255,255,0.02); border-radius: var(--radius-sm); border-left: 3px solid var(--accent-orange);">
+            <b>🌅 ЗАВТРАК:</b> Плотная загрузка сложными углеводами + качественный белок + клетчатка. Жиры на минимуме.
+          </div>
+          <div style="padding: 12px 16px; background: rgba(255,255,255,0.02); border-radius: var(--radius-sm); border-left: 3px solid var(--accent-blue);">
+            <b>🍌 ПЕРЕКУС 1:</b> Протеиновый коктейль на белковом молоке + 1 банан перед тренировкой.
+          </div>
+          <div style="padding: 12px 16px; background: rgba(255,255,255,0.02); border-radius: var(--radius-sm); border-left: 3px solid var(--accent-green);">
+            <b>🍲 ОБЕД:</b> Чистый сложный углевод (рис Басмати / гречка) + нежирный белок (курица / индейка) + зеленые овощи.
+          </div>
+          <div style="padding: 12px 16px; background: rgba(255,255,255,0.02); border-radius: var(--radius-sm); border-left: 3px solid var(--accent-purple);">
+            <b>🌙 УЖИН:</b> Максимально «сухой» и плотный по белку (рыба, яичные белки) + исключительно зеленые овощи.
+          </div>
+          <div style="padding: 12px 16px; background: rgba(255,255,255,0.02); border-radius: var(--radius-sm); border-left: 3px solid var(--accent-cyan);">
+            <b>🥝 ПЕРЕД СНОМ:</b> 2 штуки киви (кислотность для белка) или свежий огурец (объем без калорий).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Recipes -->
+    <section id="recipes" class="section">
+      <h2 class="section-title">👨‍🍳 4. Шеф-Меню (ТОП-5 Блюд)</h2>
+      <div class="card-grid">
+        
+        <div class="recipe-card">
+          <div class="recipe-header">🥞 Овсяноблин с Творожным Пампом</div>
+          <div class="recipe-meta">3 яйца (2 цельных + 1 белок), 50–100г овсянки, 100г творога (0-2%).</div>
+          <p style="font-size: 13px; color: var(--text-secondary);">Перемешать, обжарить на сухой сковороде. На горячий блин посыпать тертый низкокалорийный сыр (~30%).</p>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-header">🐟 Овсяноблин «Морской Бриз»</div>
+          <div class="recipe-meta">База блина (яйца + овсянка) + баночка тунца в собственном соку.</div>
+          <p style="font-size: 13px; color: var(--text-secondary);">Идеальный микс сложных углеводов и долгоусвояемого белка. Подавать со свежим огурцом.</p>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-header">🌯 Высокобелковая ПП-Шаверма</div>
+          <div class="recipe-meta">Протеиновая пита/лаваш, куриное филе в специях, свежий огурец.</div>
+          <p style="font-size: 13px; color: var(--text-secondary);">Соус: Греческий йогурт (0-2%) + чеснок + капля соевого соуса. Обман мозга без нарушения диеты!</p>
+        </div>
+
+        <div class="recipe-card">
+          <div class="recipe-header">🥗 Белковый Салат «Океанский»</div>
+          <div class="recipe-meta">Тунец в с/соку, яичные белки, огурец, красный лук, немного кукурузы.</div>
+          <p style="font-size: 13px; color: var(--text-secondary);">Заправка: Греческий йогурт + 1 ч.л. горчицы (вкус сочного правильного майонеза).</p>
+        </div>
+
+        <div class="recipe-card" style="grid-column: 1 / -1;">
+          <div class="recipe-header">🍔 Легендарный Салат «Биг Мак»</div>
+          <div class="recipe-meta">Постный говяжий/куриный фарш, пекинская капуста, огурцы, черри, красный лук.</div>
+          <p style="font-size: 13px; color: var(--text-secondary);">Заправка: Греческий йогурт + чеснок + паприка. Полное ощущение, что ешь бургер, но в формате чистого белка и клетчатки!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 5: Workouts -->
+    <section id="workout" class="section">
+      <h2 class="section-title">🏋️‍♂️ 5. Тренировочный Протокол (5 Дней)</h2>
+      <div class="accordion">
+        
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🔴 ДЕНЬ 1: Грудь + Дельты + Трицепс (Обман ЦНС на Бицепс)</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p><b>• Бицепс (Антагонист на старте):</b> Жим в скамье Скотта / Сгибания с ротацией (2 х 2-3 подх) + Молоточки (2 подх).</p>
+            <p><b>• Грудь (База):</b> Жим на наклонной скамье (3-4 подх) + Жим в Хаммере (3 подх).</p>
+            <p><b>• Плечи & Трицепс:</b> Махи гантелями в стороны (3-4 подх) + Брусья (3 подх) + Блок с косичкой (3 подх).</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🟠 ДЕНЬ 2: Протокол «Ноги-Здоровье & Проработка»</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p><b>• Защита коленей:</b> Статические удержания для связок под скейт/сноуборд.</p>
+            <p><b>• База & Ноги:</b> Болгарские сплит-приседания (3-4 подх) + Румынская тяга (3-4 подх) + Ягодичный мостик (3 подх).</p>
+            <p><b>• Изоляция:</b> Разгибания/Сгибания ног + Разведение/Сведение + Голень + МФР роллером.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🟡 ДЕНЬ 3: Спина + Задняя дельта + Бицепс (Обман ЦНС на Трицепс)</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p><b>• Трицепс (Антагонист):</b> 2 легких упражнения для притока крови.</p>
+            <p><b>• Спина:</b> Подтягивания широким хватом (4 подх) + Тяга Т-грифа (3-4 подх) + Тяга гор. блока (3-4 подх).</p>
+            <p><b>• Добивка:</b> Задняя дельта (махи в наклоне) + Гиперэкстензия + 2 упражнения на бицепс.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🟢 ДЕНЬ 4: День Активного Восстановления</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p>Полный отдых от железа. Нахаживание нормы 15-30k шагов, сессия растяжки и работа над осанкой.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🔵 ДЕНЬ 5: Спец-день «ПЛЕЧЕВОЙ ПОЯС & РУКИ-ТИТАНЫ»</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p><b>• Плечи:</b> Жим гантелей сидя (3 подх) + Махи в стороны (2-3 упр) + Задняя дельта (2 упр).</p>
+            <p><b>• Руки:</b> 2 упражнения на бицепс + 2 упражнения на трицепс (по 3 подхода, жесткий фокус).</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>🟣⚪ ДНИ 6 и 7: Полный Отдых & Регенерация</span>
+            <span class="accordion-icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p>Пассивное восстановление, сауна, легкие прогулки, подготовка к новому циклу.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 6: Posture -->
+    <section id="posture" class="section">
+      <h2 class="section-title">🧘‍♂️ 6. Осанка и Коррекция Скелета</h2>
+      <div class="card">
+        <h4 style="color: var(--accent-cyan); margin-bottom: 12px;">Утренний дефолт (Каждое утро):</h4>
+        <ul style="padding-left: 20px; font-size: 14px; color: var(--text-secondary); margin-bottom: 20px;">
+          <li><b>Кошка-Корова (1 мин):</b> Мобилизация позвоночника.</li>
+          <li><b>Раскрытие грудного отдела:</b> Ротация корпуса из положения на четвереньках.</li>
+          <li><b>Вакуум живота (3-5 подходов):</b> Укрепление поперечной мышцы для плоского живота.</li>
+        </ul>
+
+        <h4 style="color: var(--accent-orange); margin-bottom: 12px;">Устранение вываленного живота & сутулости:</h4>
+        <ul style="padding-left: 20px; font-size: 14px; color: var(--text-secondary);">
+          <li><b>Растяжка сгибателей бедра (1 мин на ногу):</b> Возвращает таз из переднего наклона.</li>
+          <li><b>Ягодичный мостик с подкручиванием таза:</b> Включает ягодицы.</li>
+          <li><b>Растяжка грудных в дверном проеме:</b> Расправляет плечи в стороны.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 7: Vitamins -->
+    <section id="vitamins" class="section">
+      <h2 class="section-title">💊 7. Суточный Стек Витаминов</h2>
+      <div class="card" style="padding: 0; overflow: hidden;">
+        <table class="custom-table">
+          <thead>
+            <tr>
+              <th>Время</th>
+              <th>Препарат / БАД</th>
+              <th>Цель и Функция</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>УТРО</b></td>
+              <td>Омега-3</td>
+              <td>Сердечно-сосудистая система, суставы и эластичность тканей.</td>
+            </tr>
+            <tr>
+              <td><b>УТРО</b></td>
+              <td>Кальций</td>
+              <td>Укрепление костей при ударных нагрузках (скейт/сноуборд).</td>
+            </tr>
+            <tr>
+              <td><b>УТРО</b></td>
+              <td>Глюкозамин</td>
+              <td>Защита и восстановление хрящей от тяжелых тренировок.</td>
+            </tr>
+            <tr>
+              <td><b>ВЕЧЕР</b></td>
+              <td>Омега-3 (2-я порция)</td>
+              <td>Поддержание суточного баланса жирных кислот.</td>
+            </tr>
+            <tr>
+              <td><b>ВЕЧЕР</b></td>
+              <td>Цинк & Магний</td>
+              <td>Поддержка тестостерона, расслабление ЦНС и мышечное восстановление.</td>
+            </tr>
+            <tr>
+              <td><b>ВЕЧЕР</b></td>
+              <td>Витамин B12</td>
+              <td>Улучшение обмена веществ и поддержка нервной системы.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
